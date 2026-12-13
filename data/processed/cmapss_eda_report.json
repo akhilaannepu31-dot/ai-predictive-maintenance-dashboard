@@ -1,0 +1,9 @@
+{
+  "dataset": "NASA C-MAPSS FD001 Turbofan Engine Degradation",
+  "total_cycles": 20631,
+  "num_engines": 100,
+  "min_engine_life_cycles": 128,
+  "max_engine_life_cycles": 362,
+  "mean_engine_life_cycles": 206.31,
+  "median_engine_life_cycles": 199.0
+}

@@ -1,0 +1,18 @@
+{
+  "explained_model": "XGBoost",
+  "sample_size": 400,
+  "global_mean_abs_shap": {
+    "Tool wear (min)": 1.59465,
+    "Rotational speed (rpm)": 1.37927,
+    "Power (W)": 1.34106,
+    "Torque (Nm)": 0.91216,
+    "Torque_wear_index": 0.80979,
+    "Thermal_stress_ratio": 0.52904,
+    "Temp_diff (K)": 0.44387,
+    "Process temperature (K)": 0.40082,
+    "Air temperature (K)": 0.32581,
+    "Type_M": 0.07946,
+    "Type_L": 0.07197,
+    "Type_H": 0.02395
+  }
+}

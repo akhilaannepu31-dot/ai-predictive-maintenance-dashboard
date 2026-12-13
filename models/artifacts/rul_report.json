@@ -1,0 +1,22 @@
+{
+  "dataset": "NASA C-MAPSS FD001",
+  "best_model_name": "XGBoost Regressor",
+  "rul_cap_cycles": 125,
+  "train_cycles": 20631,
+  "test_engines_evaluated": 100,
+  "models": [
+    {
+      "model_name": "Random Forest Regressor",
+      "mae_cycles": 12.265,
+      "rmse_cycles": 17.922,
+      "r2_score": 0.8
+    },
+    {
+      "model_name": "XGBoost Regressor",
+      "mae_cycles": 12.014,
+      "rmse_cycles": 17.665,
+      "r2_score": 0.8057
+    }
+  ],
+  "applicability_note": "RUL estimation is valid ONLY for turbofan/sequential degradation telemetry matching C-MAPSS cycle structure. Single-snapshot AI4I sensors report failure risk probability rather than exact RUL cycles."
+}

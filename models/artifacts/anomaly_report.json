@@ -1,0 +1,13 @@
+{
+  "model": "Isolation Forest",
+  "trained_on_healthy_samples": 7729,
+  "contamination": 0.035,
+  "threshold_warning_p95": -0.00933,
+  "threshold_critical_p99": 0.02665,
+  "score_min": -0.17638,
+  "score_max": 0.06899,
+  "test_anomalies_detected": 79,
+  "test_total_samples": 2000,
+  "test_failure_anomaly_capture_rate": 0.2941,
+  "test_healthy_false_alarm_rate": 0.0305
+}

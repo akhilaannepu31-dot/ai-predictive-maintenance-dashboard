@@ -1,0 +1,120 @@
+{
+  "best_model_name": "XGBoost",
+  "selection_criterion": "0.60 * Recall + 0.25 * F1-Score + 0.15 * ROC-AUC (Recall-prioritized)",
+  "train_samples": 8000,
+  "test_samples": 2000,
+  "train_failure_rate": 0.0339,
+  "test_failure_rate": 0.034,
+  "feature_names": [
+    "Air temperature (K)",
+    "Process temperature (K)",
+    "Rotational speed (rpm)",
+    "Torque (Nm)",
+    "Tool wear (min)",
+    "Type_L",
+    "Type_M",
+    "Type_H",
+    "Temp_diff (K)",
+    "Power (W)",
+    "Torque_wear_index",
+    "Thermal_stress_ratio"
+  ],
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.858,
+      "precision": 0.1786,
+      "recall": 0.8824,
+      "f1_score": 0.297,
+      "roc_auc": 0.9385,
+      "confusion_matrix": [
+        [
+          1656,
+          276
+        ],
+        [
+          8,
+          60
+        ]
+      ],
+      "feature_importance": {
+        "Torque (Nm)": 0.366,
+        "Power (W)": 0.19527,
+        "Rotational speed (rpm)": 0.11475,
+        "Tool wear (min)": 0.10889,
+        "Temp_diff (K)": 0.0656,
+        "Torque_wear_index": 0.05996,
+        "Thermal_stress_ratio": 0.04222,
+        "Air temperature (K)": 0.02435,
+        "Process temperature (K)": 0.01147,
+        "Type_L": 0.00521,
+        "Type_M": 0.00427,
+        "Type_H": 0.00201
+      }
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.982,
+      "precision": 0.6905,
+      "recall": 0.8529,
+      "f1_score": 0.7632,
+      "roc_auc": 0.9833,
+      "confusion_matrix": [
+        [
+          1906,
+          26
+        ],
+        [
+          10,
+          58
+        ]
+      ],
+      "feature_importance": {
+        "Power (W)": 0.19617,
+        "Rotational speed (rpm)": 0.19469,
+        "Torque (Nm)": 0.17188,
+        "Tool wear (min)": 0.14551,
+        "Torque_wear_index": 0.11746,
+        "Thermal_stress_ratio": 0.07127,
+        "Temp_diff (K)": 0.05288,
+        "Air temperature (K)": 0.02404,
+        "Process temperature (K)": 0.01759,
+        "Type_L": 0.00386,
+        "Type_M": 0.00345,
+        "Type_H": 0.00119
+      }
+    },
+    {
+      "model_name": "XGBoost",
+      "accuracy": 0.989,
+      "precision": 0.8382,
+      "recall": 0.8382,
+      "f1_score": 0.8382,
+      "roc_auc": 0.9839,
+      "confusion_matrix": [
+        [
+          1921,
+          11
+        ],
+        [
+          11,
+          57
+        ]
+      ],
+      "feature_importance": {
+        "Rotational speed (rpm)": 0.20668,
+        "Power (W)": 0.19955,
+        "Torque (Nm)": 0.12452,
+        "Tool wear (min)": 0.12077,
+        "Torque_wear_index": 0.10992,
+        "Thermal_stress_ratio": 0.07329,
+        "Temp_diff (K)": 0.05158,
+        "Type_M": 0.03073,
+        "Air temperature (K)": 0.02711,
+        "Process temperature (K)": 0.02426,
+        "Type_H": 0.0161,
+        "Type_L": 0.01547
+      }
+    }
+  ]
+}
